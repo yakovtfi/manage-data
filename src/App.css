@@ -1,42 +1,363 @@
-#root {
-  max-width: 1280px;
+.app {
+  max-width: 1100px;
   margin: 0 auto;
-  padding: 2rem;
+  padding: 2.5rem 1.5rem 7rem;
+  color: #0f172a;
+}
+
+.data-header {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  margin-bottom: 2rem;
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: 2.4rem;
+  letter-spacing: 0.03em;
+}
+
+.subtitle {
+  margin: 0;
+  color: #64748b;
+  font-size: 0.95rem;
+}
+
+.controls {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 1rem;
+  margin-bottom: 2rem;
+  padding: 1.2rem 1rem;
+  background: #ffffff;
+  border-radius: 0.9rem;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 10px 20px rgba(15, 23, 42, 0.05);
+}
+
+.control-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  text-align: left;
+}
+
+.control-group label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.control-group input,
+.control-group select {
+  padding: 0.55rem 0.7rem;
+  border-radius: 0.7rem;
+  border: 1px solid #e2e8f0;
+  font-size: 0.95rem;
+  outline: none;
+  background: #ffffff;
+}
+
+.control-group input:focus,
+.control-group select:focus {
+  border-color: #0ea5e9;
+  transform: translateY(-1px);
+}
+
+.most-dangerous {
+  margin-bottom: 2rem;
+}
+
+.most-dangerous h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1.2rem;
+}
+
+.list-section h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1.2rem;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+  background: #ffffff;
+  border-radius: 1rem;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 10px 20px rgba(15, 23, 42, 0.05);
+}
+
+.terrorists-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.terrorists-table thead {
+  background: #f8fafc;
+  border-bottom: 2px solid #e2e8f0;
+}
+
+.terrorists-table th {
+  padding: 1rem 0.75rem;
+  text-align: left;
+  font-weight: 600;
+  color: #475569;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  letter-spacing: 0.05em;
+}
+
+.terrorists-table tbody tr {
+  border-bottom: 1px solid #f1f5f9;
+  transition: background-color 0.2s ease;
+  cursor: pointer;
+}
+
+.terrorists-table tbody tr:hover {
+  background-color: #f8fafc;
+}
+
+.terrorists-table tbody tr:last-child {
+  border-bottom: none;
+}
+
+.terrorists-table td {
+  padding: 0.75rem;
+  color: #0f172a;
+}
+
+.image-cell {
+  width: 80px;
+}
+
+.table-image {
+  width: 60px;
+  height: 60px;
+  border-radius: 0.5rem;
+  object-fit: cover;
+  display: block;
+}
+
+.name-cell {
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.attacks-cell {
+  font-weight: 600;
   text-align: center;
 }
 
-.logo {
-  height: 6em;
-  padding: 1.5em;
-  will-change: filter;
-  transition: filter 300ms;
-}
-.logo:hover {
-  filter: drop-shadow(0 0 2em #646cffaa);
-}
-.logo.react:hover {
-  filter: drop-shadow(0 0 2em #61dafbaa);
+.relation-cell {
+  color: #64748b;
+  font-size: 0.85rem;
+  max-width: 300px;
 }
 
-@keyframes logo-spin {
-  from {
-    transform: rotate(0deg);
+.status-badge {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.status-active {
+  background-color: #fee2e2;
+  color: #991b1b;
+}
+
+.status-quiet {
+  background-color: #fef3c7;
+  color: #92400e;
+}
+
+.status-dead {
+  background-color: #f3f4f6;
+  color: #374151;
+}
+
+.status-israeli-agent {
+  background-color: #dbeafe;
+  color: #1e40af;
+}
+
+.highlighted-row {
+  background-color: #fff7ed;
+  border-left: 3px solid #f97316;
+}
+
+.highlighted-row:hover {
+  background-color: #ffedd5;
+}
+
+.number-1 {
+  position: absolute;
+  top: 0.75rem;
+  left: 0.75rem;
+  padding: 0.25rem 0.6rem;
+  font-size: 0.75rem;
+  color: #ffffff;
+  border-radius: 999px;
+}
+
+.card-content  {
+  padding: 0.85rem 1rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.18rem;
+  text-align: left;
+  align-items: center;  
+  
+}
+
+.image-wrapper{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+}
+
+
+.card-content h3 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.organization {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #6b7280;
+}
+
+.status,
+.attacks {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #111827;
+}
+
+.relation {
+  margin-top: 0.3rem;
+  font-size: 0.85rem;
+  color: #4b5563;
+}
+
+.empty-state {
+  margin-top: 1rem;
+  color: #9ca3af;
+  font-size: 0.95rem;
+}
+
+.details-panel {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: #ffffff;
+  border-top: 1px solid #e2e8f0;
+  box-shadow: 0 -20px 40px rgba(15, 23, 42, 0.12);
+  padding: 1rem 1.5rem 1.5rem;
+  z-index: 20;
+}
+
+.details-bonus {
+  margin: 0 0 0.5rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #f97316;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.details-panel__content {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap: 1rem;
+  align-items: center;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.details-panel__image img {
+  width: 120px;
+  height: 120px;
+  border-radius: 0.9rem;
+  object-fit: cover;
+  display: block;
+}
+
+.details-panel__info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.details-panel__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.details-panel__header h3 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.details-panel__close {
+  border: 1px solid #e2e8f0;
+  background: #ffffff;
+  border-radius: 999px;
+  padding: 0.35rem 0.85rem;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.details-panel__close:hover {
+  border-color: #0ea5e9;
+  color: #0ea5e9;
+}
+
+@media (max-width: 640px) {
+  .app {
+    padding-inline: 1rem;
   }
-  to {
-    transform: rotate(360deg);
+
+  .details-panel {
+    padding-inline: 1.1rem;
   }
-}
 
-@media (prefers-reduced-motion: no-preference) {
-  a:nth-of-type(2) .logo {
-    animation: logo-spin infinite 20s linear;
+  .details-panel__content {
+    grid-template-columns: 1fr;
+    text-align: left;
   }
-}
 
-.card {
-  padding: 2em;
-}
+  .details-panel__image img {
+    width: 100%;
+    height: 180px;
+  }
 
-.read-the-docs {
-  color: #888;
+  .terrorists-table {
+    font-size: 0.8rem;
+  }
+
+  .terrorists-table th,
+  .terrorists-table td {
+    padding: 0.5rem 0.4rem;
+  }
+
+  .table-image {
+    width: 45px;
+    height: 45px;
+  }
+
+  .relation-cell {
+    max-width: 150px;
+    font-size: 0.75rem;
+  }
 }
